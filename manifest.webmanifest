@@ -1,0 +1,14 @@
+{
+  "id":"./",
+  "name":"عالمنا",
+  "short_name":"عالمنا",
+  "description":"محتوى عربي عالمي يعمل كنسخة PWA مستقلة.",
+  "lang":"ar",
+  "dir":"rtl",
+  "start_url":"./",
+  "scope":"./",
+  "display":"standalone",
+  "background_color":"#f0f7ff",
+  "theme_color":"#0b6bff",
+  "icons":[{"src":"abdou-world.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]
+}

@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b6bff">
+  <meta name="description" content="عالمنا: تطبيق عربي للمحتوى التعليمي والإخباري والرياضي والصحي.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_MA">
+  <meta property="og:site_name" content="عالمنا">
+  <meta property="og:title" content="عالمنا | أخبار ورياضة ومحتوى عربي">
+  <meta property="og:description" content="أخبار العالم، الرياضة، الترتيب، التعليم والصحة من مصادر موثوقة.">
+  <meta property="og:image" content="https://gomiseghani06-tech.github.io/-Abdou-World-publication/social-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="عالمنا | أخبار ورياضة ومحتوى عربي">
+  <meta name="twitter:description" content="أخبار العالم، الرياضة، الترتيب، التعليم والصحة من مصادر موثوقة.">
+  <meta name="twitter:image" content="https://gomiseghani06-tech.github.io/-Abdou-World-publication/social-preview.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="abdou-world.svg" type="image/svg+xml">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6469063660111342" crossorigin="anonymous"></script>
+  <title>عالمنا</title>
+  <style>
+    @font-face{font-family:"Noto Sans Arabic";src:url("./NotoSansArabic-Regular.ttf") format("truetype");font-style:normal;font-weight:400 600;font-display:swap}
+    @font-face{font-family:"Noto Sans Arabic";src:url("./NotoSansArabic-Bold.ttf") format("truetype");font-style:normal;font-weight:700 900;font-display:swap}
+    :root{--blue:#2563eb;--blue-dark:#174bb5;--green:#118566;--ink:#17233c;--muted:#67758b;--line:#dfe7f3;--canvas:#f3f6fb;--paper:#fff;--yellow:#fff3cd;--shadow:0 12px 34px rgba(31,63,110,.09)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 85% 0%,rgba(37,99,235,.08),transparent 20rem),var(--canvas);color:var(--ink);font-family:"Noto Sans Arabic","Segoe UI",Tahoma,"Arial",sans-serif;font-size:16px;line-height:1.75;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}button,input,select,textarea{font-family:"Noto Sans Arabic","Segoe UI",Tahoma,"Arial",sans-serif}button{cursor:pointer}:focus-visible{outline:3px solid #f3b61f;outline-offset:3px}h1,h2,h3,p,button,th,td,a{font-feature-settings:"kern" 1,"liga" 1}
+    h1,h2,h3{font-weight:900;letter-spacing:-.01em}h1{line-height:1.35}.card h2,.standings-section h2{line-height:1.55}.hero p,.detail p,.card p,.status-note{font-weight:500}
+    header{position:sticky;top:0;z-index:20;height:72px;padding:0 18px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(223,231,243,.9);background:rgba(255,255,255,.92);box-shadow:0 4px 18px rgba(31,63,110,.06);backdrop-filter:blur(14px)}
+    .brand{display:flex;align-items:center;gap:8px;font-size:22px;font-weight:900;color:var(--blue)}.user{display:flex;align-items:center}.bell{position:relative;width:42px;height:42px;border:1px solid var(--line);border-radius:50%;background:#fff;font-size:20px}.bell:after{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:#ef4444;top:6px;right:6px;border:2px solid #fff}
+    .profile-photo{width:42px;height:42px;margin-inline-start:8px;border:3px solid #fff;border-radius:50%;object-fit:cover;object-position:center 18%;box-shadow:0 4px 14px rgba(31,63,110,.16)}
+    main{max-width:1120px;margin:auto}.hero{position:relative;overflow:hidden;margin:18px 16px 14px;padding:28px 30px;border-radius:22px;background:linear-gradient(128deg,#174bb5 0%,#2563eb 58%,#0fa77d 118%);color:#fff;box-shadow:0 16px 38px rgba(37,99,235,.16)}.hero:after{content:"";position:absolute;width:180px;height:180px;border:26px solid rgba(255,255,255,.09);border-radius:50%;left:-75px;bottom:-105px}.hero h1{position:relative;margin:0 0 7px;font-size:27px}.hero p{position:relative;margin:0;max-width:620px;opacity:.94;line-height:1.8}
+    .top-actions{display:flex;gap:10px;padding:0 16px}.top-actions button{flex:1;min-height:46px;border:0;border-radius:12px;font-weight:900}.login-button{background:#17233c;color:#fff}
+    .search{margin:16px 16px 0}.search input{width:100%;min-height:52px;padding:13px 17px;border:1px solid var(--line);border-radius:16px;font-size:16px;background:#fff;box-shadow:0 8px 24px rgba(31,63,110,.05)}.search input:focus{border-color:#93b4ef}
+    .tabs{display:flex;gap:9px;overflow-x:auto;padding:14px 16px 16px}.tabs button{flex:0 0 auto;min-height:40px;border:1px solid #dbe5f3;padding:8px 16px;border-radius:20px;background:#fff;color:#526176;font-weight:800;box-shadow:0 4px 12px rgba(31,63,110,.04)}.tabs button.active{border-color:var(--blue);background:var(--blue);color:#fff;box-shadow:0 8px 16px rgba(37,99,235,.18)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:0 16px 110px}.card{border:1px solid rgba(223,231,243,.9);background:#fff;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);transition:transform .18s ease,box-shadow .18s ease}.card:hover{transform:translateY(-3px);box-shadow:0 18px 38px rgba(31,63,110,.14)}.card-art{height:118px;display:grid;place-items:center;font-size:52px;background:linear-gradient(135deg,#eaf1ff,#dff7ef)}.card:nth-child(2n) .card-art{background:linear-gradient(135deg,#fff4d9,#ffe9de)}.card-body{padding:15px}.card h2{margin:0 0 7px;font-size:17px}.card p{min-height:43px;margin:0;color:var(--muted);font-size:13.5px;line-height:1.65}.open-button{width:100%;margin-top:11px;min-height:42px;border:0;border-radius:11px;background:var(--blue);color:#fff;font-weight:900;transition:background .15s}.open-button:hover{background:var(--blue-dark)}
+    .detail{display:none;padding:16px 16px 110px}.detail.active{display:block}.back{border:1px solid var(--line);background:#fff;padding:10px 16px;border-radius:11px;font-weight:900}.detail h1{margin-top:20px;font-size:28px}.detail p{line-height:2;color:#364152}
+    .standings-section{margin-top:18px;padding:18px;border:1px solid var(--line);border-radius:18px;background:#fff;box-shadow:var(--shadow)}.standings-section h2{margin:0 0 5px;font-size:20px}.standings-section small{display:block;color:var(--muted);margin-bottom:12px}.standings-wrap{overflow-x:auto;border:1px solid #edf1f6;border-radius:12px}.standings-table{width:100%;border-collapse:collapse;text-align:right}.standings-table th,.standings-table td{padding:10px 8px;border-bottom:1px solid #edf1f5}.standings-table th{background:#eff4fc;color:#31518a}.standings-table tr:last-child td{border-bottom:0}.standings-table tr:nth-child(even) td{background:#fafcff}.official-link{display:inline-block;margin-top:12px;padding:10px 13px;border-radius:11px;background:#eef4ff;color:#174ea6;text-decoration:none;font-weight:800}.update-button{margin:12px 0 0;border:0;border-radius:11px;background:var(--blue);color:#fff;padding:10px 13px;font-weight:800}.status-note{color:var(--muted);line-height:1.7}
+    .live-source{display:inline-flex;align-items:center;gap:6px;margin-top:8px;color:#3e5d8d;font-size:12px;font-weight:900}.live-source:before{content:"";width:7px;height:7px;border-radius:50%;background:#19a974}.source-row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.source-chip{padding:6px 10px;border:1px solid var(--line);border-radius:99px;background:#fff;color:#526176;font-size:12px;font-weight:800}.live-detail{margin-top:16px;padding:16px;border:1px solid var(--line);border-radius:16px;background:#fff}.live-detail p{margin:0 0 12px}.live-detail .official-link{margin-top:0}
+    .news-media{position:relative;overflow:hidden;height:118px;background:#edf3f8}.news-media img{width:100%;height:100%;display:block;object-fit:cover}.news-image-credit{position:absolute;bottom:0;right:0;left:0;padding:4px 8px;background:rgba(23,35,60,.76);color:#fff;font-size:10px;font-weight:700}.live-detail-media{overflow:hidden;margin-bottom:12px;border-radius:14px;background:#edf3f8}.live-detail-media img{width:100%;max-height:330px;display:block;object-fit:cover}.live-detail-media small{display:block;padding:7px 10px;color:#526176;background:#f7f9fc}
+    .health-sources{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}.health-source{padding:13px;border:1px solid var(--line);border-radius:14px;background:#fff}.health-source strong{display:block;margin-bottom:5px}.health-source a{color:#174ea6;text-decoration:none;font-weight:800}.health-disclaimer{margin-top:14px;padding:12px;border-radius:12px;background:#fff4d6;color:#6d561c;line-height:1.8}
+    .firebase-social{margin-top:18px;padding:16px;border:1px solid var(--line);border-radius:16px;background:#fff}.firebase-social-head{display:flex;align-items:center;justify-content:space-between;gap:10px}.firebase-social button{border:0;border-radius:10px;padding:9px 12px;background:#2563eb;color:#fff;font-weight:900}.firebase-social button.secondary{background:#edf1f7;color:#26364e}.firebase-social button.danger{background:#fff0f0;color:#a12d35}.like-count{margin-inline-start:8px;font-weight:900}.comment-list{display:grid;gap:8px;margin-top:12px}.comment-row{padding:11px;border-radius:11px;background:#f5f8fc}.comment-row-head{display:flex;justify-content:space-between;gap:8px;margin-bottom:5px}.comment-row strong{font-size:13px}.comment-row time{color:#718096;font-size:11px}.comment-form{display:grid;gap:8px;margin-top:12px}.comment-form textarea{width:100%;min-height:86px;padding:11px;border:1px solid var(--line);border-radius:11px;resize:vertical}.comment-status{min-height:20px;color:#718096;font-size:12px}
+    .news-media video{width:100%;height:100%;display:block;object-fit:cover;background:#17233c}.live-detail-media video{width:100%;max-height:330px;display:block;background:#17233c}.media-unavailable{display:grid;place-items:center;height:118px;background:linear-gradient(135deg,#eaf1ff,#dff7ed);color:#526176;font-weight:900}
+    body.world-view-active #grid{grid-template-columns:1fr;max-width:760px;margin-inline:auto}.world-news-layout{width:100%;border-bottom:1px solid var(--line);background:#fff}.world-news-layout:last-child{border-bottom:0}.world-news-layout .news-media{height:220px}.world-news-layout .card-body{padding:18px}.world-news-layout .card-body h2{font-size:22px;line-height:1.55}.world-news-layout .card-body p{font-size:15px;line-height:1.85}.world-news-layout .open-button{max-width:220px}.world-date-divider{margin:8px 16px 2px;color:#526176;font-size:13px;font-weight:900}
+    .world-news-layout .news-media img,.world-news-layout .news-media video{width:100%;aspect-ratio:16/9;height:auto;max-height:260px;object-fit:cover;object-position:center}
+    .toast{position:fixed;z-index:60;bottom:82px;right:16px;left:16px;max-width:420px;margin:auto;padding:12px 14px;border-radius:12px;background:#17233c;color:#fff;text-align:center;font-weight:800;transform:translateY(130px);transition:.25s}.toast.visible{transform:translateY(0)}
+    nav{position:fixed;z-index:30;bottom:0;left:0;right:0;min-height:72px;padding:8px max(12px,calc((100% - 520px)/2));display:flex;justify-content:space-around;align-items:center;border-top:1px solid rgba(223,231,243,.9);background:rgba(255,255,255,.95);box-shadow:0 -8px 24px rgba(31,63,110,.06);backdrop-filter:blur(14px)}nav button{min-width:92px;border:0;border-radius:12px;background:transparent;color:#718096;font-weight:800}nav button.active{background:#edf4ff;color:var(--blue)}nav span{display:block;margin-bottom:1px;font-size:20px}
+    @media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:520px){
+      header{height:64px;padding-inline:12px}.brand{font-size:19px}.bell{width:38px;height:38px}.hero{margin:12px;padding:22px 20px;border-radius:18px}.hero h1{font-size:23px}.hero p{font-size:14px}.top-actions{padding-inline:12px}.search{margin-inline:12px}.tabs{padding-inline:12px}.grid{grid-template-columns:1fr;gap:12px;padding-inline:12px}.card{display:grid;grid-template-columns:92px 1fr}.card-art{height:100%;min-height:138px;font-size:38px}.card-body{padding:13px}.card h2{font-size:16px}.card p{min-height:38px}
+      .detail{padding-inline:10px}.detail h1{font-size:21px}.standings-section{padding:12px 8px}.standings-section h2{font-size:17px}.standings-wrap{overflow-x:hidden}.standings-table{table-layout:fixed}.standings-table th,.standings-table td{padding:8px 3px;font-size:10.5px;line-height:1.45;overflow-wrap:anywhere}.standings-table th:nth-child(1),.standings-table td:nth-child(1){width:8%}.standings-table th:nth-child(2),.standings-table td:nth-child(2){width:33%}.standings-table th:nth-child(3),.standings-table td:nth-child(3){width:9%}.standings-table th:nth-child(4),.standings-table td:nth-child(4){width:18%}.standings-table th:nth-child(5),.standings-table td:nth-child(5){width:20%}.standings-table th:nth-child(6),.standings-table td:nth-child(6){width:12%}.official-link,.update-button{max-width:100%;font-size:13px;white-space:normal}
+      .world-news-layout .news-media,.live-detail-media{height:210px}.world-news-layout .news-media img,.live-detail-media img{width:100%;height:100%;object-fit:cover;object-position:center}.world-news-layout .card-body{padding:14px}.world-news-layout .card-body h2{font-size:18px;line-height:1.5}.world-news-layout .card-body p{font-size:14px;line-height:1.75}
+      nav{min-height:66px}nav button{min-width:88px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">🌍 عالمنا</div>
+    <div class="user">
+      <button class="bell" id="bellButton" type="button" aria-label="التنبيهات">🔔</button>
+      <img class="profile-photo" src="profile-photo.jpg" alt="صورة مالك التطبيق">
+    </div>
+  </header>
+  <main>
+    <section id="home">
+      <div class="hero"><h1>مرحباً 👋</h1><p>اكتشف محتوى التعليم والفنون والرياضة والصحة والأخبار العالمية.</p></div>
+      <div class="top-actions">
+        <button class="login-button" id="installButton" type="button" hidden>⬇ تثبيت التطبيق</button>
+      </div>
+      <div class="search"><input id="search" type="search" placeholder="🔍 ابحث في الأخبار والمحتوى..." aria-label="البحث"></div>
+      <div class="tabs" role="tablist" aria-label="تصنيف المحتوى">
+        <button class="active" type="button" data-category="all">الكل</button><button type="button" data-category="edu">التعليم</button><button type="button" data-category="art">الفن والثقافة</button><button type="button" data-category="digital">التربية الرقمية</button><button type="button" data-category="sport">الرياضة</button><button type="button" data-category="health">الصحة</button><button type="button" data-category="world">أخبار العالم</button>
+      </div>
+      <div class="grid" id="grid"></div>
+    </section>
+    <section class="detail" id="detail" aria-live="polite"></section>
+  </main>
+
+  <div class="toast" id="toast" role="status"></div>
+  <nav aria-label="التنقل">
+    <button class="active" type="button" data-nav="home"><span>🏠</span>الرئيسية</button>
+    <button type="button" data-nav="news"><span>📰</span>الأخبار</button>
+  </nav>
+
+  <script>
+    const categories={
+      edu:{label:"التعليم",icon:"📚"},art:{label:"الفن والثقافة",icon:"🎭"},digital:{label:"التربية الرقمية",icon:"📱"},sport:{label:"الرياضة",icon:"🏆"},health:{label:"الصحة",icon:"💚"},world:{label:"أخبار العالم",icon:"🌐"}
+    };
+    const defaultCards=[
+      {id:"edu",category:"edu",title:"غضب نقابي حول امتحانات الريادة",summary:"متابعة موضوع الامتحانات والتصحيح وكراسة النقط.",detail:"أساتذة مكلفون بمراقبة التصحيح والنقط والإجراءات المرتبطة بامتحانات الريادة. النقابات تطالب ببرمجة واضحة ونقل التوقيتات بشكل رسمي.",likes:0,liked:false,comments:[]},
+      {id:"art",category:"art",title:"الفنون والثقافة في العالم",summary:"سينما وموسيقى وآداب ومعارض وفنانون.",detail:"تابع الأخبار الثقافية والفنية من مصادر إعلامية موثوقة، مع ذكر المصدر والصورة والتاريخ."},
+      {id:"digital",category:"digital",title:"التربية الرقمية: قاعدة 10 دقائق",summary:"راحة كل 50 دقيقة من استعمال الشاشة.",detail:"بعد كل خمسين دقيقة أمام الشاشة، خذ عشر دقائق للراحة والماء والحركة والنظر إلى مسافة بعيدة.",likes:0,liked:false,comments:[]},
+      {id:"sport",category:"sport",title:"الرياضة وترتيبات البطولات",summary:"ترتيب دوري أبطال أوروبا والبطولة المغربية.",detail:"الجداول أدناه تعرض المسابقة الحالية وروابط المصادر الرسمية."},
+      {id:"health-mental",category:"health",title:"العناية بالصحة النفسية",summary:"تطبيقات النوم والتفاعل الاجتماعي والدعم المهني.",detail:"راجع مؤشرات الضيق والقلق بمرور الوقت، واحافظ على نوم منتظم وحركة يومية ووقت آمن للتواصل الاجتماعي. إن استمر الضيق أو أثر على الحياة اليومية، استشر مختصًا نفسيًا مرخصًا."},
+      {id:"health-sleep",category:"health",title:"النوم وصحة الجسد والذهن",summary:"مراجعة دراسات عن عدد الساعات والروتين.",detail:"لكبار البالغين، توصي مراكز النوم عادة بـ7 إلى 9 ساعات، مع مواعيد ثابتة وتقليل الضوء والشاشات قبل النوم. احتياجات الأطفال والمراهقين تختلف حسب العمر."},
+      {id:"health-movement",category:"health",title:"الحركة والتغذية الصحية",summary:"نصائح جسدية مبنية على توصيات الصحة العامة.",detail:"حافظ على النشاط المنتظم وحركات القوة، وزِد الخضار والفواكه والبقول والحبوب الكاملة، وحدد السكر والملح والمشروبات الغازية. تُراجع الاحتياجات الفردية مع اختصاصي تغذية أو طبيب."},
+      {id:"health-studies",category:"health",title:"دراسات وتطورات صحية موثقة",summary:"روابط إلى الأبحاث والدراسات والمؤسسات الصحية.",detail:"تعتمد هذه الصفحة على بيانات المؤسسات العلمية والدراسات المحكمة، لا على أخبار رأي أو وصفات غير منشورة."},
+      {id:"world",category:"world",title:"أخبار العالم",summary:"تغطية مختصرة من مصادر موثوقة.",detail:"تابع التطورات الدولية عبر المصادر الإخبارية والوكالات الرسمية، وتحقق من التاريخ والمصدر قبل مشاركة الخبر.",likes:0,liked:false,comments:[]},
+      {id:"world-science",category:"world",title:"العلوم والتكنولوجيا",summary:"أحدث التطورات العلمية والتقنية.",detail:"اطلع على أخبار البحث العلمي والابتكار والتكنولوجيا عبر الجامعات والمؤسسات العلمية الرسمية.",likes:0,liked:false,comments:[]},
+      {id:"world-climate",category:"world",title:"المناخ والبيئة",summary:"متابعة المناخ والطاقة والحفاظ على الطبيعة.",detail:"تتبع تقارير المناخ والبيئة الصادرة عن المنظمات الدولية والهيئات الوطنية المتخصصة.",likes:0,liked:false,comments:[]}
+    ];
+    let cards=[];
+    let liveWorldCards=[];
+    let liveSportCards=[];
+    let liveArtCards=[];
+    let activeCategory="all";
+    let installPrompt=null;
+
+    function escapeText(text){const span=document.createElement("span");span.textContent=String(text);return span.innerHTML}
+    function showToast(message){const toast=document.getElementById("toast");toast.textContent=message;toast.classList.add("visible");window.setTimeout(()=>toast.classList.remove("visible"),2600)}
+    function renderCards(){
+      const grid=document.getElementById("grid");const query=document.getElementById("search").value.trim();grid.replaceChildren();
+      let visibleCards=cards;
+      if(activeCategory==="world")visibleCards=[...liveWorldCards,...cards.filter(card=>card.category==="world"&&!card.live)];
+      if(activeCategory==="sport")visibleCards=[...liveSportCards,...cards.filter(card=>card.category==="sport"&&!card.live)];
+      if(activeCategory==="art")visibleCards=[...liveArtCards,...cards.filter(card=>card.category==="art"&&!card.live)];
+      document.body.classList.toggle("world-view-active",activeCategory==="world"||activeCategory==="sport"||activeCategory==="art");
+      visibleCards.filter(card=>(activeCategory==="all"||card.category===activeCategory)&&(!query||`${card.title} ${card.summary} ${card.detail}`.includes(query))).forEach(card=>{
+        const category=categories[card.category]||categories.news;
+        const article=document.createElement("article");article.className="card";
+        if(card.category==="world"||card.category==="sport"||card.category==="art")article.classList.add("world-news-layout");
+        const sourceInfo=card.live?`<span class="live-source">${escapeText(card.source)} • ${escapeText(card.dateLabel||"محدّث تلقائيًا")}</span>`:"";
+        let visual=`<div class="card-art" aria-hidden="true">${category.icon}</div>`;
+        if(card.live&&card.video){
+          visual=card.video.includes("<")||card.video.includes("iframe")
+            ?`<div class="news-media"><div class="media-unavailable">🎬 فيديو من ${escapeText(card.source)}</div></div>`
+            :`<div class="news-media"><video controls preload="metadata" src="${escapeText(card.video)}"><span>الفيديو من ${escapeText(card.source)}</span></video><span class="news-image-credit">الفيديو: ${escapeText(card.source)}</span></div>`;
+        }else if(card.live&&card.image){
+          visual=`<div class="news-media"><img src="${escapeText(card.image)}" alt="${escapeText(card.imageAlt||card.title)}" loading="lazy" referrerpolicy="no-referrer"><span class="news-image-credit">الصورة: ${escapeText(card.imageCredit||card.source)}</span></div>`;
+        }
+        article.innerHTML=`${visual}<div class="card-body"><h2>${escapeText(card.title)}</h2><p>${escapeText(card.summary)}</p>${sourceInfo}<button class="open-button" type="button">قراءة الخبر والتفاصيل ←</button></div>`;
+        article.querySelector(".open-button").addEventListener("click",()=>openDetail(card));grid.append(article);
+      });
+    }
+    function openDetail(card){
+      document.getElementById("home").style.display="none";
+      const detail=document.getElementById("detail");detail.className="detail active";
+      detail.dataset.cardId=card.id;
+      detail.dataset.socialReady="false";
+      let extra="";
+      if(card.live){
+        let media="";
+        if(card.video&&!card.video.includes("<")&&!card.video.includes("iframe")){
+          media=`<div class="live-detail-media"><video controls preload="metadata" src="${escapeText(card.video)}"></video><small>الفيديو: ${escapeText(card.source)}</small></div>`;
+        }else if(card.image){
+          media=`<div class="live-detail-media"><img src="${escapeText(card.image)}" alt="${escapeText(card.imageAlt||card.title)}" referrerpolicy="no-referrer"><small>الصورة: ${escapeText(card.imageCredit||card.source)}</small></div>`;
+        }
+        extra=`<div class="live-detail">${media}<p>${escapeText(card.detail||card.summary)}</p><span class="live-source">${escapeText(card.source)} • ${escapeText(card.dateLabel||"محدّث تلقائيًا")}</span><br><a class="official-link" href="${escapeText(card.url)}" target="_blank" rel="noopener noreferrer">فتح الخبر من المصدر ↗</a></div>`;
+      }
+      if(card.id==="sport"){
+        extra=`
+          <section class="standings-section">
+            <h2>ترتيب البطولة المغربية 2026/2027</h2>
+            <small>المصدر الرسمي للاتحاد الملكي المغربي لكرة القدم</small>
+            <div class="standings-wrap">
+              <table class="standings-table">
+                <thead><tr><th>المركز</th><th>الفريق</th><th>النقاط</th></tr></thead>
+                <tbody><tr><td colspan="3" class="status-note">يتم عرض الترتيب من المصدر الرسمي. استخدم الرابط أدناه للحصول على آخر تحديث اللحظي.</td></tr></tbody>
+              </table>
+            </div>
+            <a class="official-link" href="https://frmf.ma/championnat/" target="_blank" rel="noopener noreferrer">فتح ترتيب البطولة المغربية الرسمي ↗</a>
+          </section>
+          <section class="standings-section">
+            <h2>دوري أبطال أوروبا 2026/2027</h2>
+            <small id="championsUpdated">آخر تحديث متاح: 6 ديسمبر 2026</small>
+            <div class="standings-wrap">
+              <table class="standings-table" id="championsTable">
+                <thead><tr><th>المركز</th><th>الفريق</th><th>لعب</th><th>ف/ت/خ</th><th>فرق الأهداف</th><th>النقاط</th></tr></thead>
+                <tbody id="championsRows"></tbody>
+              </table>
+            </div>
+            <button class="update-button" type="button" id="refreshStandings">تحديث الترتيب الآن</button>
+            <a class="official-link" href="https://www.uefa.com/uefachampionsleague/standings/" target="_blank" rel="noopener noreferrer">فتح ترتيب UEFA الرسمي ↗</a>
+          </section>`;
+      }
+      detail.innerHTML=`<button class="back" type="button">← رجوع</button><h1>${escapeText(card.title)}</h1><p>${escapeText(card.detail)}</p>${extra}`;
+      detail.querySelector(".back").addEventListener("click",goHome);
+      if(card.id==="sport"){
+        renderFallbackChampions();
+        const refresh=detail.querySelector("#refreshStandings");
+        refresh.addEventListener("click",()=>updateChampionsStandings(refresh));
+        updateChampionsStandings(refresh);
+      }
+      window.scrollTo(0,0);
+    }
+    function goHome(){document.getElementById("detail").className="detail";document.getElementById("home").style.display="block";window.scrollTo(0,0)}
+    const fallbackChampions=[
+      ["1","Real Madrid","5","5/0/0","+10","15"],
+      ["2","Paris Saint-Germain","5","4/1/0","+15","13"],
+      ["3","Como","5","4/0/1","+14","12"],
+      ["4","Barcelona","5","4/0/1","+11","12"],
+      ["5","Liverpool","5","4/0/1","+7","12"],
+      ["6","Real Betis","5","4/0/1","+4","12"],
+      ["7","Arsenal","5","3/2/0","+5","11"],
+      ["8","Manchester City","5","3/1/1","+5","10"],
+      ["9","Sporting CP","5","3/1/1","+4","10"],
+      ["10","Borussia Dortmund","5","3/1/1","+2","10"]
+    ];
+    function renderChampionRows(rows){
+      const container=document.getElementById("championsRows");
+      if(!container)return;
+      container.innerHTML=rows.map(row=>`<tr>${row.map((value,index)=>`<td>${index===1?escapeText(value):escapeText(value)}</td>`).join("")}</tr>`).join("");
+    }
+    function renderFallbackChampions(){
+      renderChampionRows(fallbackChampions);
+    }
+    async function updateChampionsStandings(button){
+      if(!navigator.onLine){
+        renderFallbackChampions();
+        document.getElementById("championsUpdated").textContent="متاح بلا اتصال — نسخة محفوظة في التطبيق";
+        if(button)button.textContent="تحديث الترتيب الآن";
+        return;
+      }
+      if(button){button.disabled=true;button.textContent="جارٍ التحديث…";}
+      try{
+        const response=await fetch("https://site.api.espn.com/apis/v2/sports/soccer/uefa.champions/standings?season=2026",{cache:"no-store"});
+        if(!response.ok)throw new Error("Standings unavailable");
+        const data=await response.json();
+        const entries=data.children?.[0]?.standings?.entries||[];
+        if(!entries.length)throw new Error("Standings empty");
+        const rows=entries.slice(0,10).map(entry=>{
+          const stats={};
+          entry.stats.forEach(stat=>stats[stat.abbreviation]=stat.displayValue);
+          return [stats.R||"",entry.team.displayName,stats.GP||"0",`${stats.W||0}/${stats.D||0}/${stats.L||0}`,stats.GD||"0",stats.P||"0"];
+        });
+        renderChampionRows(rows);
+        document.getElementById("championsUpdated").textContent=`تم التحديث تلقائيًا: ${new Date().toLocaleString("ar-MA")}`;
+        localStorage.setItem("abdou-world-champions-v1",JSON.stringify({date:Date.now(),rows}));
+      }catch(error){
+        const cached=JSON.parse(localStorage.getItem("abdou-world-champions-v1")||"null");
+        if(cached?.rows?.length)renderChampionRows(cached.rows);
+        else renderFallbackChampions();
+        document.getElementById("championsUpdated").textContent="تعذر التحديث المباشر — تم عرض آخر نسخة متاحة";
+      }finally{
+        if(button){button.disabled=false;button.textContent="تحديث الترتيب الآن";}
+      }
+    }
+    const worldFeeds=[
+      {source:"الجزيرة العربية",rss:"https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9"},
+      {source:"فرانس24 العربية",rss:"https://www.france24.com/ar/rss"}
+    ];
+    function stripHtml(html){
+      const element=document.createElement("div");
+      element.innerHTML=html||"";
+      return (element.textContent||element.innerText||"").replace(/\s+/g," ").trim();
+    }
+    function formatNewsDate(value){
+      const date=new Date(value);
+      return Number.isNaN(date.getTime())?"محدّث تلقائيًا":date.toLocaleString("ar-MA",{dateStyle:"medium",timeStyle:"short"});
+    }
+    async function refreshWorldNews(){
+      if(!navigator.onLine)return;
+      const allItems=[];
+      await Promise.all(worldFeeds.map(async feed=>{
+        try{
+          const endpoint=`https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(feed.rss)}&count=8`;
+          const response=await fetch(endpoint,{cache:"no-store"});
+          if(!response.ok)return;
+          const data=await response.json();
+          if(!Array.isArray(data.items))return;
+          data.items.slice(0,8).forEach(item=>{
+            const summary=stripHtml(item.description||item.content||"");
+            const enclosureImage=item.enclosure?.link||item.thumbnail||item.media?.[0]?.link||"";
+            const contentImage=(item.content||item.description||"").match(/<img[^>]+src=["']([^"']+)["']/i)?.[1]||"";
+            const image=enclosureImage||contentImage||"";
+            allItems.push({
+              id:`world-${encodeURIComponent(item.link||item.title)}`,
+              category:"world",
+              live:true,
+              title:item.title||"خبر من "+feed.source,
+              summary:summary.slice(0,150)+(summary.length>150?"…":""),
+              detail:summary,
+              source:feed.source,
+              dateLabel:formatNewsDate(item.pubDate),
+              url:item.link||"",
+              image,
+              video:"",
+              imageAlt:item.title||"صورة الخبر",
+              imageCredit:feed.source
+            });
+          });
+        }catch(error){
+          // Keep cached items if the source is unavailable.
+        }
+      }));
+      if(allItems.length){
+        liveWorldCards=allItems.slice(0,16);
+        localStorage.setItem("abdou-world-news-live-v1",JSON.stringify({date:Date.now(),cards:liveWorldCards}));
+        if(activeCategory==="world")renderCards();
+      }
+    }
+    const sportFeeds=[
+      {source:"فرانس24 الرياضة",rss:"https://www.france24.com/ar/رياضة/rss"},
+      {source:"الجزيرة العربية الرياضة",rss:"https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9"}
+    ];
+    async function refreshSportNews(){
+      if(!navigator.onLine)return;
+      const allItems=[];
+      await Promise.all(sportFeeds.map(async feed=>{
+        try{
+          const endpoint=`https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(feed.rss)}&count=10`;
+          const response=await fetch(endpoint,{cache:"no-store"});
+          if(!response.ok)return;
+          const data=await response.json();
+          if(!Array.isArray(data.items))return;
+          data.items.forEach(item=>{
+            const summary=stripHtml(item.description||item.content||"");
+            const image=item.enclosure?.link||item.thumbnail||item.media?.[0]?.link||"";
+            const categoriesText=(item.categories||[]).join(" ");
+            const sportText=`${item.title||""} ${summary}`;
+            const sportMarkers=["رياضة","كرة","دوري","بطولة","مباراة","فريق","كأس","دورة","سباق","ملعب","فيفا","كرة السلة","تنس","موسم","هداف"];
+            const looksSport=categoriesText.includes("رياضة")||sportMarkers.some(marker=>sportText.includes(marker));
+            if(feed.source.includes("الجزيرة")&&!looksSport)return;
+            const enclosureUrl=item.enclosure?.link||item.enclosure?.thumbnail||"";
+            const enclosureType=item.enclosure?.type||item.media?.[0]?.type||"";
+            const video=enclosureType.toLowerCase().startsWith("video/")?enclosureUrl:
+              (item.content||item.description||"").match(/<iframe[^>]+src=["']([^"']+)["']/i)?.[1]||"";
+            allItems.push({
+              id:`sport-${encodeURIComponent(item.link||item.title)}`,
+              category:"sport",
+              live:true,
+              title:item.title||"خبر رياضي من "+feed.source,
+              summary:summary.slice(0,150)+(summary.length>150?"…":""),
+              detail:summary,
+              source:feed.source,
+              dateLabel:formatNewsDate(item.pubDate),
+              url:item.link||"",
+              image,
+              imageAlt:item.title||"صورة الخبر الرياضي",
+              imageCredit:feed.source
+            });
+          });
+        }catch(error){}
+      }));
+      if(allItems.length){
+        liveSportCards=allItems.slice(0,12);
+        localStorage.setItem("abdou-world-sport-live-v1",JSON.stringify({date:Date.now(),cards:liveSportCards}));
+        if(activeCategory==="sport")renderCards();
+      }
+    }
+    function restoreSportNews(){
+      try{
+        const cached=JSON.parse(localStorage.getItem("abdou-world-sport-live-v1")||"null");
+        if(cached?.cards?.length)liveSportCards=cached.cards;
+      }catch(error){liveSportCards=[]}
+    }
+    const artFeeds=[
+      {source:"فرانس24 الثقافة والفنون",rss:"https://www.france24.com/ar/ثقافة/rss"},
+      {source:"الجزيرة العربية الثقافة",rss:"https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9"}
+    ];
+    async function refreshArtNews(){
+      if(!navigator.onLine)return;
+      const allItems=[];
+      await Promise.all(artFeeds.map(async feed=>{
+        try{
+          const endpoint=`https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(feed.rss)}&count=10`;
+          const response=await fetch(endpoint,{cache:"no-store"});
+          if(!response.ok)return;
+          const data=await response.json();
+          if(!Array.isArray(data.items))return;
+          data.items.forEach(item=>{
+            const summary=stripHtml(item.description||item.content||"");
+            const image=item.enclosure?.link||item.thumbnail||item.media?.[0]?.link||"";
+            const categoriesText=(item.categories||[]).join(" ");
+            const artText=`${item.title||""} ${summary}`;
+            const artMarkers=["فن","ثقافة","سينما","مسرح","موسيقى","فنان","فنانة","أدب","معرض","مهرجان","كتاب","رواية","مخرج","فيلم","موسيقي","تصوير"];
+            const looksArt=categoriesText.includes("ثقافة")||artMarkers.some(marker=>artText.includes(marker));
+            if(feed.source.includes("الجزيرة")&&!looksArt)return;
+            const enclosureUrl=item.enclosure?.link||item.enclosure?.thumbnail||"";
+            const enclosureType=item.enclosure?.type||item.media?.[0]?.type||"";
+            const video=enclosureType.toLowerCase().startsWith("video/")?enclosureUrl:
+              (item.content||item.description||"").match(/<iframe[^>]+src=["']([^"']+)["']/i)?.[1]||"";
+            allItems.push({
+              id:`art-${encodeURIComponent(item.link||item.title)}`,
+              category:"art",
+              live:true,
+              title:item.title||"خبر ثقافي من "+feed.source,
+              summary:summary.slice(0,150)+(summary.length>150?"…":""),
+              detail:summary,
+              source:feed.source,
+              dateLabel:formatNewsDate(item.pubDate),
+              url:item.link||"",
+              image,
+              video,
+              imageAlt:item.title||"صورة الخبر الثقافي",
+              imageCredit:feed.source
+            });
+          });
+        }catch(error){}
+      }));
+      if(allItems.length){
+        liveArtCards=allItems.slice(0,12);
+        localStorage.setItem("abdou-world-art-live-v1",JSON.stringify({date:Date.now(),cards:liveArtCards}));
+        if(activeCategory==="art")renderCards();
+      }
+    }
+    function restoreArtNews(){
+      try{
+        const cached=JSON.parse(localStorage.getItem("abdou-world-art-live-v1")||"null");
+        if(cached?.cards?.length)liveArtCards=cached.cards;
+      }catch(error){liveArtCards=[]}
+    }
+    function restoreWorldNews(){
+      try{
+        const cached=JSON.parse(localStorage.getItem("abdou-world-news-live-v1")||"null");
+        if(cached?.cards?.length)liveWorldCards=cached.cards;
+      }catch(error){liveWorldCards=[]}
+    }
+    document.querySelectorAll(".tabs button").forEach(button=>button.addEventListener("click",()=>{activeCategory=button.dataset.category;document.querySelectorAll(".tabs button").forEach(item=>item.classList.toggle("active",item===button));renderCards()}));
+    document.getElementById("search").addEventListener("input",renderCards);
+    document.getElementById("bellButton").addEventListener("click",()=>showToast("تنبيه: تابع مستجدات الفن والرياضة والأخبار العالمية"));
+    document.querySelectorAll("[data-nav]").forEach(button=>button.addEventListener("click",()=>{if(button.dataset.nav==="home"){goHome();activeCategory="all";renderCards()}else{goHome();activeCategory="world";document.querySelectorAll(".tabs button").forEach(item=>item.classList.toggle("active",item.dataset.category==="world"));renderCards()}}));
+    window.addEventListener("beforeinstallprompt",event=>{event.preventDefault();installPrompt=event;document.getElementById("installButton").hidden=false});
+    document.getElementById("installButton").addEventListener("click",async()=>{if(!installPrompt)return;installPrompt.prompt();await installPrompt.userChoice;installPrompt=null;document.getElementById("installButton").hidden=true});
+    function updateOfflineStatus(){
+      const status=document.getElementById("offlineStatus");
+      if(status)status.textContent=navigator.onLine?"متصل":"أنت بلا اتصال";
+    }
+    window.addEventListener("online",()=>{updateOfflineStatus();refreshWorldNews();refreshSportNews();refreshArtNews();});
+    window.addEventListener("offline",updateOfflineStatus);
+    const NEWS_REFRESH_INTERVAL=24*60*60*1000;
+    function refreshWorldNewsIfDue(){
+      try{
+        const cached=JSON.parse(localStorage.getItem("abdou-world-news-live-v1")||"null");
+        if(!cached?.date||Date.now()-Number(cached.date)>=NEWS_REFRESH_INTERVAL)refreshWorldNews();
+      }catch(error){refreshWorldNews()}
+    }
+    cards=[...defaultCards];
+    restoreWorldNews();
+    restoreSportNews();
+    restoreArtNews();
+    updateOfflineStatus();
+    renderCards();
+    refreshWorldNewsIfDue();
+    refreshSportNews();
+    refreshArtNews();
+    window.setInterval(refreshWorldNewsIfDue,NEWS_REFRESH_INTERVAL);
+    if("serviceWorker" in navigator&&window.isSecureContext&&location.protocol!=="file:"){navigator.serviceWorker.register("./service-worker.js").catch(()=>updateOfflineStatus())}
+  </script>
+  <script type="module" src="./firebase-comments.js"></script>
+</body>
+</html>

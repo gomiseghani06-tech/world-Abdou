@@ -1,0 +1,39 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /social_comments/{commentId} {
+      allow read: if true;
+      allow create: if request.auth != null
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.articleId is string
+        && request.resource.data.articleId.size() > 0
+        && request.resource.data.displayName is string
+        && request.resource.data.displayName.size() <= 80
+        && request.resource.data.text is string
+        && request.resource.data.text.size() >= 2
+        && request.resource.data.text.size() <= 500
+        && request.resource.data.approved == true
+        && !request.resource.data.text.lower().matches('.*(spam|porn|sex|threat|hate|abuse|تحرش|تهديد|سبام|إباحية|اباحية|إساءة|قذف).*');
+      allow update: if false;
+      allow delete: if request.auth != null
+        && resource.data.uid == request.auth.uid;
+    }
+
+    match /social_likes/{articleId}/users/{uid} {
+      allow read: if true;
+      allow create, update: if request.auth != null
+        && request.auth.uid == uid;
+      allow delete: if request.auth != null
+        && request.auth.uid == uid;
+    }
+
+    match /social_likes/{articleId} {
+      allow read: if true;
+      allow create, update: if request.auth != null
+        && request.resource.data.count is int
+        && request.resource.data.count >= 0
+        && request.resource.data.count <= 1000000;
+      allow delete: if false;
+    }
+  }
+}
